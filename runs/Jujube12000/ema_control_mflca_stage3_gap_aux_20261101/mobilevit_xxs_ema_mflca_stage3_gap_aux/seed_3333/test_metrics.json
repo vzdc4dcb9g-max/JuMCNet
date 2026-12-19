@@ -1,0 +1,106 @@
+{
+  "accuracy": 0.9419354838709677,
+  "macro_precision": 0.9435030201042864,
+  "macro_recall": 0.9414891574283398,
+  "macro_f1": 0.9423651664003437,
+  "per_class_precision": [
+    0.9183168316831684,
+    0.9605911330049262,
+    0.955,
+    0.9525,
+    0.8975609756097561,
+    0.9770491803278688
+  ],
+  "per_class_recall": [
+    0.9251870324189526,
+    0.972568578553616,
+    0.955,
+    0.9501246882793017,
+    0.9177057356608479,
+    0.9283489096573209
+  ],
+  "per_class_f1": [
+    0.9217391304347825,
+    0.966542750929368,
+    0.955,
+    0.951310861423221,
+    0.907521578298397,
+    0.952076677316294
+  ],
+  "per_class_support": [
+    401,
+    401,
+    400,
+    401,
+    401,
+    321
+  ],
+  "confusion_matrix": [
+    [
+      371,
+      4,
+      13,
+      5,
+      8,
+      0
+    ],
+    [
+      7,
+      390,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      8,
+      4,
+      382,
+      2,
+      4,
+      0
+    ],
+    [
+      7,
+      0,
+      3,
+      381,
+      10,
+      0
+    ],
+    [
+      8,
+      7,
+      2,
+      9,
+      368,
+      7
+    ],
+    [
+      3,
+      1,
+      0,
+      3,
+      16,
+      298
+    ]
+  ],
+  "loss": 0.17644700022153956,
+  "class_names": [
+    "bianxing",
+    "gantiao",
+    "haozao",
+    "liekou",
+    "meibian",
+    "niaozhuo"
+  ],
+  "checkpoint": "E:\\vsCodeWorkspace\\JujubeDefectBench\\runs\\Jujube12000\\ema_control_mflca_stage3_gap_aux_20261101\\mobilevit_xxs_ema_mflca_stage3_gap_aux\\seed_3333\\checkpoints\\best.pth",
+  "checkpoint_sha256": "a9a729c03dbc6fdfb40d9d881d9dc9acb13eedfa76bd86fd9dca76b30db88ba5",
+  "train_seed": 3333,
+  "weight_source": "ema",
+  "checkpoint_epoch": 112,
+  "best_val_macro_f1": 0.9485203811552009,
+  "evaluation_seconds": 10.220509700011462,
+  "run_id": "seed_3333",
+  "round": 1
+}

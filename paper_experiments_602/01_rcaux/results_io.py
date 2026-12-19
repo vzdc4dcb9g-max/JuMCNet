@@ -4,6 +4,7 @@ from pathlib import Path
 import yaml
 HERE = Path(__file__).resolve().parent
 PROJECT = Path(os.environ.get("JUMCNET_ROOT", HERE.parents[1]))
+RCAUX_RUNS = PROJECT / "runs" / "Jujube12000" / "rcaux"
 seeds = [1111,2222,3333,4444,5555]
 groups = [('k2_w015',2,.15),('k4_w015',4,.15),('k8_w015',8,.15),('k4_w010',4,.10),('k4_w020',4,.20)]
 def read(p):
@@ -15,7 +16,7 @@ def collect():
     detail, summary = [], []
     for name,k,w in groups:
         ref=name=='k4_w015'
-        root=PROJECT/'runs/Jujube12000/jumcnet' if ref else HERE/'runs'/name
+        root=PROJECT/'runs/Jujube12000/jumcnet' if ref else RCAUX_RUNS/name
         block=[]
         for seed in seeds:
             run=root/f'seed_{seed}'

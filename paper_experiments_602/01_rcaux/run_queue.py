@@ -1,7 +1,7 @@
 """List archived jobs by default. Training and testing require an explicit new directory."""
 import sys, os, subprocess, argparse
 from pathlib import Path
-from results_io import groups, seeds, HERE, PROJECT
+from results_io import groups, seeds, HERE, PROJECT, RCAUX_RUNS
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--setting',choices=[g[0] for g in groups if g[0]!='k4_w015'])
@@ -26,7 +26,7 @@ def main():
             cmd=[sys.executable,'-B','-u',str(PROJECT/(args.action+'.py')),'--resolved-config',str(cfg),'--output-dir',str(run)]
             if args.action=='test':
                 env['CUDA_VISIBLE_DEVICES']='-1'
-                cmd+=['--checkpoint',str(HERE/'runs'/g/f'seed_{seed}'/'checkpoints/best.pth')]
+                cmd+=['--checkpoint',str(RCAUX_RUNS/g/f'seed_{seed}'/'checkpoints/best.pth')]
             with (run/(args.action+'.log')).open('xb') as log:
                 subprocess.run(cmd,cwd=PROJECT,env=env,stdout=log,stderr=subprocess.STDOUT,check=True)
 if __name__=='__main__':main()

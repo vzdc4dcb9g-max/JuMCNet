@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "E:\\env\\conda\\2025\\envs\\cnn-learning\\python.exe",
+    "-B",
+    "-u",
+    "runs/Jujube12000/ema_control_mflca_stage3_gap_aux_20261101/replay/implementation/run_train.py",
+    "--dataset-config",
+    "runs/Jujube12000/ema_control_mflca_stage3_gap_aux_20261101/replay/configs/seed_1111/dataset.yaml",
+    "--experiment-config",
+    "runs/Jujube12000/ema_control_mflca_stage3_gap_aux_20261101/replay/configs/seed_1111/experiment.yaml",
+    "--model-config",
+    "runs/Jujube12000/ema_control_mflca_stage3_gap_aux_20261101/replay/configs/seed_1111/model.yaml",
+    "--train-seed",
+    "1111"
+  ],
+  "cwd": ".",
+  "resume": false,
+  "path_basis": "Project root. The archived invocation is shown with rebased paths. The packaged replay configs write to a separate runs namespace."
+}

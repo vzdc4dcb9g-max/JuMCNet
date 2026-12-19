@@ -59,7 +59,7 @@ def metrics(y, pred):
 
 
 def load_predictions(record, samples, job):
-    p = HERE / record["path"]
+    p = PROJECT / record["path"]
     c = record["condition"]
     check(digest(p) == record["sha256"], p)
     if p.suffix == ".csv":
