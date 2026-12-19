@@ -65,6 +65,6 @@ def main():
                 w=csv.DictWriter(f,fieldnames=list(items[0]));w.writeheader();w.writerows(items)
     else:
         for n,rows in [('by_seed',detail),('table8',summary)]:
-            assert read(HERE/'tables'/(n+'.csv'))==[{k:str(v) for k,v in r.items()} for r in rows],n
+            assert read(RCAUX_RUNS/'tables'/(n+'.csv'))==[{k:str(v) for k,v in r.items()} for r in rows],n
     for r in summary:print(*r.values())
 if __name__=='__main__':main()

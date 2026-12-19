@@ -1,11 +1,12 @@
 """Rebuild the crop/resize entries in Tables 10 and 11 from the paired measurements."""
+# When running the device scripts in this checkout, pass --shared-root pointing to the project root.
 from pathlib import Path
 from statistics import mean,stdev
 import argparse,csv,json,os,math,hashlib
 import numpy as np
 
 HERE=Path(__file__).resolve().parent
-PROJECT=Path(os.environ.get('JUMCNET_ROOT',HERE.parents[1]))
+PROJECT=Path(os.environ.get('JUMCNET_ROOT',HERE.parents[4]))
 BASE=PROJECT/'deployment/raspberry_pi5/optimization/20260918_crop_resize/results'
 PACK=HERE/'device_package'
 def load(p):

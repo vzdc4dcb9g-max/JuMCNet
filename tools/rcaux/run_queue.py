@@ -1,7 +1,7 @@
 """List archived jobs by default. Training and testing require an explicit new directory."""
 import sys, os, subprocess, argparse
 from pathlib import Path
-from results_io import groups, seeds, HERE, PROJECT, RCAUX_RUNS
+from results_io import groups, seeds, PROJECT, RCAUX_RUNS
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--setting',choices=[g[0] for g in groups if g[0]!='k4_w015'])
@@ -17,7 +17,7 @@ def main():
         if g=='k4_w015' or args.setting and args.setting!=g:continue
         for seed in seeds:
             if args.seed and seed!=args.seed:continue
-            cfg=HERE/'configs'/g/f'seed_{seed}.yaml'
+            cfg=PROJECT/'configs/experiments/rcaux'/g/f'seed_{seed}.yaml'
             print(g,seed,cfg)
             if args.action=='list':continue
             env=dict(os.environ,PYTHONHASHSEED=str(seed),PYTHONDONTWRITEBYTECODE='1',PYTHONIOENCODING='utf-8')

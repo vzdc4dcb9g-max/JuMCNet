@@ -9,7 +9,9 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 PROJECT = Path(os.environ.get("JUMCNET_ROOT", HERE.parents[1])).resolve()
-PLAN = json.loads((HERE / "protocol.json").read_bytes())
+CONFIG = PROJECT / "configs/experiments/perturbations"
+RESULTS = PROJECT / "runs/Jujube12000/perturbations"
+PLAN = json.loads((CONFIG / "protocol.json").read_bytes())
 CONDITIONS = tuple(PLAN["conditions"])
 
 
@@ -29,7 +31,7 @@ def digest(path):
 
 
 def load_samples():
-    path = HERE / "samples.csv"
+    path = CONFIG / "samples.csv"
     split = PROJECT / PLAN["split"]
     check(digest(path) == PLAN["samples_sha256"], path)
     check(digest(split) == PLAN["split_sha256"], split)
@@ -93,7 +95,7 @@ def main():
     for job in jobs.values():
         verify_job(job)
     values = {}
-    for r in rows(HERE / "per_seed.csv"):
+    for r in rows(RESULTS / "per_seed.csv"):
         key = (r["model"], int(r["seed"]))
         pred = load_predictions(r, samples, jobs[key])
         correct, acc, f1 = metrics(y, pred)
@@ -104,7 +106,7 @@ def main():
         values[run] = (acc, f1)
     check(set(values) == {(*key, c) for key in jobs for c in CONDITIONS}, "missing condition")
     verified = set()
-    for row in rows(HERE / "table5.csv"):
+    for row in rows(RESULTS / "table5.csv"):
         model, c = row["model"], row["condition"]
         for i, what in enumerate(("accuracy_pct", "macro_f1_pct")):
             nums = [values[model, s, c][i] for s in PLAN["seeds"]]
