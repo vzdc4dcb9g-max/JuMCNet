@@ -1,0 +1,43 @@
+{
+  "run": "fastvit_t8_seed3333",
+  "job_id": "fastvit_t8_seed3333",
+  "seed": 3333,
+  "model_key": "fastvit_t8",
+  "model": "FastViT-T8",
+  "test_images": 2325,
+  "rails": [
+    "0V8_AON",
+    "0V8_SW",
+    "1V1_SYS",
+    "1V8_SYS",
+    "3V3_ADC",
+    "3V3_DAC",
+    "3V3_SYS",
+    "3V7_WL_SW",
+    "DDR_VDD2",
+    "DDR_VDDQ",
+    "HDMI",
+    "VDD_CORE"
+  ],
+  "idle": {
+    "seconds": 30.000075598,
+    "sample_intervals": 121,
+    "max_sample_gap_s": 0.252483299,
+    "median_sample_gap_s": 0.250007864,
+    "joules": 47.7076485074953,
+    "mean_w": 1.590250942923484
+  },
+  "full": {
+    "seconds": 74.716219111,
+    "sample_intervals": 300,
+    "max_sample_gap_s": 0.253615252,
+    "median_sample_gap_s": 0.2500207805,
+    "joules": 470.39864897947217,
+    "mean_w": 6.295803703351718
+  },
+  "rail_j_per_image": 0.2023219995610633,
+  "wall_ms_per_image": 32.13600821978495,
+  "idle_subtracted_rail_j_per_image": 0.15121768218775347,
+  "model_sha256": "dd0a9cf1c9e360ef3442d50f8ba534dacfde1124309c423472efc2a2fdfce1e8",
+  "checkpoint_sha256": "aabc589bf7b75c4ca75708d2b5b32bdb89aeb6c6d0aa6c8f54af535759f81334"
+}

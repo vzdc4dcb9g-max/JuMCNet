@@ -1,0 +1,18 @@
+{
+  "remote_parent": "/home/admin/projects/jujube-benchmark/jujube_pmic_abba_20261209_d6556573794d",
+  "remote_output": "/home/admin/projects/jujube-benchmark/jujube_pmic_abba_20261209_d6556573794d/results",
+  "executable": "/home/admin/.venvs/model-infer/bin/python",
+  "seeds": [
+    2222,
+    3333,
+    4444,
+    5555
+  ],
+  "upload_sha256": {
+    "measure_batch.py": "b8335209128f399ecb9188282341145186031b671c393b4705e3f5130d9632d8",
+    "batch_runner.py": "64cd58608dea49eb8d3cfc883f60aca31dfae80b5d27a43ca20be86fc63f2c95",
+    "expected.json": "5c248ddeeae6981b9cfb1c3a2e195309f8b7dff3b30d7c316f5de2f74b7f6b93"
+  },
+  "source_sha256": "b8335209128f399ecb9188282341145186031b671c393b4705e3f5130d9632d8",
+  "pid": 234057
+}

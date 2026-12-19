@@ -1,0 +1,7 @@
+﻿true/pred,Deformed,Shriveled,Normal,Cracked,Moldy,Bird-pecked
+Deformed,379,5,7,5,5,0
+Shriveled,7,391,0,0,3,0
+Normal,12,5,379,0,4,0
+Cracked,12,0,2,377,10,0
+Moldy,11,7,1,7,370,5
+Bird-pecked,2,0,0,4,15,300

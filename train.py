@@ -1110,7 +1110,7 @@ def main() -> None:
             "split": "val",
             "note": (
                 "best.pth is selected on this same val split, so it is expected "
-                "to look equal or better here; compare test.py for generalization. "
+                "to look equal or better here. "
                 "topk_ema averages the k highest-val EMA snapshots, not the final k epochs."
             ),
             "topk": topk_ema,

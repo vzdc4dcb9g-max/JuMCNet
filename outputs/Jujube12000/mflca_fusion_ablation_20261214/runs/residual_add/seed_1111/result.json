@@ -1,0 +1,13 @@
+{
+  "group": "residual_add",
+  "seed": 1111,
+  "best_epoch": 151,
+  "alpha_by_stage": "[]",
+  "val200_accuracy_pct": 94.02597402597402,
+  "val200_macro_f1_pct": 94.09427739862856,
+  "test_accuracy_pct": 94.23655913978494,
+  "test_macro_f1_pct": 94.29720382955156,
+  "correct": 2191,
+  "test_count": 2325,
+  "checkpoint_sha256": "b6a5d16e065df44f1b25673773d2da1b3618edf964b37066c527968a45ecb3f0"
+}

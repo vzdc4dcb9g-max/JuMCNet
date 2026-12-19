@@ -1,0 +1,43 @@
+{
+  "run": "ghostnet_100_seed2222",
+  "job_id": "ghostnet_100_seed2222",
+  "seed": 2222,
+  "model_key": "ghostnet_100",
+  "model": "GhostNet",
+  "test_images": 2325,
+  "rails": [
+    "0V8_AON",
+    "0V8_SW",
+    "1V1_SYS",
+    "1V8_SYS",
+    "3V3_ADC",
+    "3V3_DAC",
+    "3V3_SYS",
+    "3V7_WL_SW",
+    "DDR_VDD2",
+    "DDR_VDDQ",
+    "HDMI",
+    "VDD_CORE"
+  ],
+  "idle": {
+    "seconds": 30.000076615,
+    "sample_intervals": 121,
+    "max_sample_gap_s": 0.287920955,
+    "median_sample_gap_s": 0.249987429,
+    "joules": 40.99853449761882,
+    "mean_w": 1.3666143264820731
+  },
+  "full": {
+    "seconds": 60.616076831,
+    "sample_intervals": 243,
+    "max_sample_gap_s": 0.252782044,
+    "median_sample_gap_s": 0.250148794,
+    "joules": 247.82816412669453,
+    "mean_w": 4.08848901286781
+  },
+  "rail_j_per_image": 0.1065927587641697,
+  "wall_ms_per_image": 26.071430895053762,
+  "idle_subtracted_rail_j_per_image": 0.07096316779110187,
+  "model_sha256": "a0792fd1db6eed042924f601dd37621fb84084655aa50c6b963812c30c66e5d8",
+  "checkpoint_sha256": "d394148af094ee372135163f98bb699d1e24c7365cf610107c44e64e5279f0ea"
+}

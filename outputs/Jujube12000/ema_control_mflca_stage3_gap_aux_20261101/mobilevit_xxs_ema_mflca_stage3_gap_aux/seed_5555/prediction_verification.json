@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "samples": 2325,
+  "accuracy": 0.9406451612903226,
+  "macro_f1": 0.9412246825370305,
+  "test_order_and_labels_match": true
+}

@@ -1,0 +1,17 @@
+{
+  "group": "mobilevitv3_fusion",
+  "seed": 3333,
+  "best_epoch": 104,
+  "alpha_by_stage": "[]",
+  "deployment_params": 751231,
+  "deployment_macs": 211215632.0,
+  "selected_val_accuracy_pct": 94.97835497835497,
+  "selected_val_macro_f1_pct": 95.0155739995529,
+  "val200_accuracy_pct": 93.5064935064935,
+  "val200_macro_f1_pct": 93.5667196228537,
+  "test_accuracy_pct": 94.6236559139785,
+  "test_macro_f1_pct": 94.66882252265,
+  "correct": 2200,
+  "test_count": 2325,
+  "checkpoint_sha256": "4eaba98a909c24afb0363199d1d9d9ae4aae3f07b26bdd6d15669e676cbb19ad"
+}

@@ -1,0 +1,14 @@
+{
+  "platform": "Linux-6.18.34+rpt-rpi-2712-aarch64-with-glibc2.41",
+  "python": "3.13.5",
+  "versions": {
+    "onnxruntime": "1.28.0",
+    "numpy": "2.4.4",
+    "Pillow": "12.2.0",
+    "psutil": "7.0.0"
+  },
+  "frequency_khz": "2400000",
+  "arm_clock": "frequency(0)=2400020480",
+  "temperature_c": 49.05,
+  "throttled": "throttled=0x0"
+}

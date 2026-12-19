@@ -1,0 +1,43 @@
+{
+  "run": "repvit_m0_9_seed1111",
+  "job_id": "repvit_m0_9_seed1111",
+  "seed": 1111,
+  "model_key": "repvit_m0_9",
+  "model": "RepViT-M0.9",
+  "test_images": 2325,
+  "rails": [
+    "0V8_AON",
+    "0V8_SW",
+    "1V1_SYS",
+    "1V8_SYS",
+    "3V3_ADC",
+    "3V3_DAC",
+    "3V3_SYS",
+    "3V7_WL_SW",
+    "DDR_VDD2",
+    "DDR_VDDQ",
+    "HDMI",
+    "VDD_CORE"
+  ],
+  "idle": {
+    "seconds": 30.000080938,
+    "sample_intervals": 121,
+    "max_sample_gap_s": 0.251525529,
+    "median_sample_gap_s": 0.249978613,
+    "joules": 42.34849461081888,
+    "mean_w": 1.4116126785903969
+  },
+  "full": {
+    "seconds": 91.45748639,
+    "sample_intervals": 367,
+    "max_sample_gap_s": 0.252749214,
+    "median_sample_gap_s": 0.250018765,
+    "joules": 521.7348080571776,
+    "mean_w": 5.704670318975925
+  },
+  "rail_j_per_image": 0.22440206798158177,
+  "wall_ms_per_image": 39.336553286021505,
+  "idle_subtracted_rail_j_per_image": 0.16887409063098707,
+  "model_sha256": "fab0649bf657c8cfa9d7f277ec23829be41c1838e3dfad12fd40388253bb1f55",
+  "checkpoint_sha256": "9c2d91bdb4eed6234b26faa4c9dbb1c9d926eacda5c10796383ea3a58cff3e36"
+}

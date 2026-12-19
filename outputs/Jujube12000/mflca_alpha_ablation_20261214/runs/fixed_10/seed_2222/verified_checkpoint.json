@@ -1,0 +1,17 @@
+{
+  "epoch": 94,
+  "source": "ema",
+  "val_f1": 0.9512280400885622,
+  "seed": 2222,
+  "group": "fixed_10",
+  "alpha_by_stage": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "registered_gamma_keys": [
+    "backbone.stages.2.1.gamma",
+    "backbone.stages.3.1.gamma",
+    "backbone.stages.4.1.gamma"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "run": "mobilevit_xxs_ema_seed3333",
+  "job_id": "mobilevit_xxs_ema_seed3333",
+  "seed": 3333,
+  "model_key": "mobilevit_xxs_ema",
+  "model": "MobileViT-XXS",
+  "test_images": 2325,
+  "rails": [
+    "0V8_AON",
+    "0V8_SW",
+    "1V1_SYS",
+    "1V8_SYS",
+    "3V3_ADC",
+    "3V3_DAC",
+    "3V3_SYS",
+    "3V7_WL_SW",
+    "DDR_VDD2",
+    "DDR_VDDQ",
+    "HDMI",
+    "VDD_CORE"
+  ],
+  "idle": {
+    "seconds": 30.000081894,
+    "sample_intervals": 121,
+    "max_sample_gap_s": 0.252121408,
+    "median_sample_gap_s": 0.249992836,
+    "joules": 47.198117825522274,
+    "mean_w": 1.5732662994817315
+  },
+  "full": {
+    "seconds": 65.69724406,
+    "sample_intervals": 264,
+    "max_sample_gap_s": 0.289871068,
+    "median_sample_gap_s": 0.249983349,
+    "joules": 346.38099939399535,
+    "mean_w": 5.272382492599726
+  },
+  "rail_j_per_image": 0.14898107500817004,
+  "wall_ms_per_image": 28.256879165591396,
+  "idle_subtracted_rail_j_per_image": 0.10452547928841763,
+  "model_sha256": "1f207896b545a8a3f299a9b3fe3169707b0db0e9ff9382ccad7400aa9d0680b8",
+  "checkpoint_sha256": "6fbb0c8b7316a40abfda38cba0f9ee9cee10b6e893ad08f7b90548db6a0f2aa6"
+}

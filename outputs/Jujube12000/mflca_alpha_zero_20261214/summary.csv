@@ -1,0 +1,2 @@
+﻿group,seeds,val200_accuracy_pct_mean,val200_accuracy_pct_sample_sd,val200_macro_f1_pct_mean,val200_macro_f1_pct_sample_sd,test_accuracy_pct_mean,test_accuracy_pct_sample_sd,test_macro_f1_pct_mean,test_macro_f1_pct_sample_sd
+fixed_00,3,94.08369408369408,0.8044652158595228,94.13518765030675,0.7741543616836876,94.19354838709677,0.14899361785538306,94.24665946917928,0.16049477929766762

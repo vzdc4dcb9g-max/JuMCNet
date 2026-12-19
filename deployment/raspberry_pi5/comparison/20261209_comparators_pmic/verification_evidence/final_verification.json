@@ -1,0 +1,240 @@
+{
+  "passed": true,
+  "read_only": true,
+  "local_only": true,
+  "batch": "E:\\vsCodeWorkspace\\JujubeDefectBench\\deployment\\raspberry_pi5\\comparison\\20261209_comparators_pmic\\original_batch",
+  "archive": "E:\\vsCodeWorkspace\\JujubeDefectBench\\deployment\\raspberry_pi5\\comparison\\20261101_comparators_ema",
+  "completed_jobs": 50,
+  "download_files_sha256_verified": 413,
+  "sources_and_manifest_match_registration": true,
+  "pre_recovery_completed_runs": {
+    "count": 19,
+    "files_sha256_verified_unchanged": 152,
+    "original_partial_sha256": "27b4671e013c06b2354a1a51a239372e5967e9e42c63480e1c5f7008b116e607",
+    "jobs": [
+      "mobilenet_v2_seed1111",
+      "resnet18_seed1111",
+      "mobilenet_v3_large_seed1111",
+      "efficientnet_b0_seed1111",
+      "repvit_m0_9_seed1111",
+      "ghostnet_100_seed1111",
+      "mobilenetv4_conv_small_seed1111",
+      "fastvit_t8_seed1111",
+      "mobilevit_xxs_ema_seed1111",
+      "julitemobileatt_paperfaithful_seed1111",
+      "mobilenet_v3_large_seed2222",
+      "efficientnet_b0_seed2222",
+      "repvit_m0_9_seed2222",
+      "ghostnet_100_seed2222",
+      "mobilenetv4_conv_small_seed2222",
+      "fastvit_t8_seed2222",
+      "mobilevit_xxs_ema_seed2222",
+      "julitemobileatt_paperfaithful_seed2222",
+      "mobilenet_v2_seed2222"
+    ]
+  },
+  "thermal_recovery": {
+    "journal_sha256": "1fb56c97d6b7e3283262cc595262918c8f1dd8bcdb5786762d95afc45f180597",
+    "excluded_failed_attempts": 1,
+    "successful_dispatches": 1,
+    "total_attempts_including_excluded_failures": 51,
+    "valid_measurements_per_seed": 1,
+    "minimum_required_wait_seconds": 300,
+    "minimum_observed_wait_seconds": 9655.107698,
+    "completed_observations_unchanged_at_every_dispatch": true,
+    "original_runner_used": true,
+    "unused_45c_guard_absent": true,
+    "failed_attempts": [
+      {
+        "failure_id": "failure_001",
+        "job_id": "resnet18_seed2222",
+        "archived_attempt": "results/incomplete_attempts/resnet18_seed2222_1796819573236375777",
+        "files_sha256": {
+          "phase.json": "3924b7a5eff8e9d1973b1201e12dc85b9d5f9c94c731d86fb05c656a1175ccc4",
+          "worker.log": "65d1cf52d5b854ca838d091adb464a08e840d4d141da11ac4a6eea17fe902abc",
+          "rails.csv": "f5e590e54965ea18293d3f29a8e01ec7338e04cd98f87681d5757153b49d41a0",
+          "power_windows.json": "34ceb3bb07031c1ca8e986867ca6185a3b4fcf2c070af5c8ce281934e7bffca9"
+        },
+        "diagnostic_throttled": "throttled=0x80000",
+        "observed_utc": "2026-12-09T09:51:53Z",
+        "hardware_reading_utc": "2026-12-09T09:56:15.769020+00:00"
+      }
+    ],
+    "dispatches": [
+      {
+        "id": "dispatch_001",
+        "failure_id": "failure_001",
+        "dispatched_utc": "2026-12-09T12:32:48.107698+00:00",
+        "wait_seconds": 9655.107698,
+        "boot_id": "23f026c0-6f69-4285-805e-a75229507dbc",
+        "pid": 1979,
+        "temperature_c": 45.2,
+        "throttled": "throttled=0x0"
+      }
+    ]
+  },
+  "raw_runs_verified": 50,
+  "images_per_run": 2325,
+  "total_prediction_records_verified": 116250,
+  "fp32_dtype_verified_runs": 50,
+  "fp32_prediction_mismatches": 0,
+  "max_abs_logit_error": {
+    "previous_pi": 0.0,
+    "desktop_onnx": 8.392333984375e-05
+  },
+  "raw_rail_samples": 34512,
+  "models_verified": 10,
+  "sample_sd_denominator": 4,
+  "independent_summary": [
+    {
+      "model": "MobileNetV2",
+      "model_key": "mobilenet_v2",
+      "seeds": [
+        1111,
+        2222,
+        3333,
+        4444,
+        5555
+      ],
+      "rail_mean_w_mean": 5.1788748812752186,
+      "rail_mean_w_sample_sd": 0.5011588975932515,
+      "rail_gross_mj_per_image_mean": 116.54744461145727,
+      "rail_gross_mj_per_image_sample_sd": 6.946953972387788
+    },
+    {
+      "model": "ResNet18",
+      "model_key": "resnet18",
+      "seeds": [
+        1111,
+        2222,
+        3333,
+        4444,
+        5555
+      ],
+      "rail_mean_w_mean": 6.8640554227179225,
+      "rail_mean_w_sample_sd": 0.3331342481396153,
+      "rail_gross_mj_per_image_mean": 356.11865263558474,
+      "rail_gross_mj_per_image_sample_sd": 5.184743436061882
+    },
+    {
+      "model": "MobileNetV3-Large",
+      "model_key": "mobilenet_v3_large",
+      "seeds": [
+        1111,
+        2222,
+        3333,
+        4444,
+        5555
+      ],
+      "rail_mean_w_mean": 4.9368929823837195,
+      "rail_mean_w_sample_sd": 0.5382876586525639,
+      "rail_gross_mj_per_image_mean": 111.60244904882424,
+      "rail_gross_mj_per_image_sample_sd": 5.010909968632741
+    },
+    {
+      "model": "EfficientNet-B0",
+      "model_key": "efficientnet_b0",
+      "seeds": [
+        1111,
+        2222,
+        3333,
+        4444,
+        5555
+      ],
+      "rail_mean_w_mean": 5.527068070238857,
+      "rail_mean_w_sample_sd": 0.43992201600559333,
+      "rail_gross_mj_per_image_mean": 231.00663768094108,
+      "rail_gross_mj_per_image_sample_sd": 15.780600709450908
+    },
+    {
+      "model": "RepViT-M0.9",
+      "model_key": "repvit_m0_9",
+      "seeds": [
+        1111,
+        2222,
+        3333,
+        4444,
+        5555
+      ],
+      "rail_mean_w_mean": 6.077393259812764,
+      "rail_mean_w_sample_sd": 0.2961007310279009,
+      "rail_gross_mj_per_image_mean": 224.26728787172615,
+      "rail_gross_mj_per_image_sample_sd": 3.8675788277205
+    },
+    {
+      "model": "GhostNet",
+      "model_key": "ghostnet_100",
+      "seeds": [
+        1111,
+        2222,
+        3333,
+        4444,
+        5555
+      ],
+      "rail_mean_w_mean": 4.434394905288279,
+      "rail_mean_w_sample_sd": 0.42294788818805473,
+      "rail_gross_mj_per_image_mean": 100.99004577610671,
+      "rail_gross_mj_per_image_sample_sd": 3.4307840038938457
+    },
+    {
+      "model": "MobileNetV4-Small",
+      "model_key": "mobilenetv4_conv_small",
+      "seeds": [
+        1111,
+        2222,
+        3333,
+        4444,
+        5555
+      ],
+      "rail_mean_w_mean": 5.024900729554747,
+      "rail_mean_w_sample_sd": 0.0631946933009574,
+      "rail_gross_mj_per_image_mean": 70.49500188939025,
+      "rail_gross_mj_per_image_sample_sd": 3.985798534547159
+    },
+    {
+      "model": "FastViT-T8",
+      "model_key": "fastvit_t8",
+      "seeds": [
+        1111,
+        2222,
+        3333,
+        4444,
+        5555
+      ],
+      "rail_mean_w_mean": 5.7388732286343425,
+      "rail_mean_w_sample_sd": 0.6089231580301406,
+      "rail_gross_mj_per_image_mean": 192.5642543919485,
+      "rail_gross_mj_per_image_sample_sd": 9.483526416384931
+    },
+    {
+      "model": "MobileViT-XXS",
+      "model_key": "mobilevit_xxs_ema",
+      "seeds": [
+        1111,
+        2222,
+        3333,
+        4444,
+        5555
+      ],
+      "rail_mean_w_mean": 4.931168244915646,
+      "rail_mean_w_sample_sd": 0.41898157374919287,
+      "rail_gross_mj_per_image_mean": 152.89884122523625,
+      "rail_gross_mj_per_image_sample_sd": 8.269043318959598
+    },
+    {
+      "model": "Ju-LiteMobileAtt",
+      "model_key": "julitemobileatt_paperfaithful",
+      "seeds": [
+        1111,
+        2222,
+        3333,
+        4444,
+        5555
+      ],
+      "rail_mean_w_mean": 5.078582078017066,
+      "rail_mean_w_sample_sd": 0.4642083174964343,
+      "rail_gross_mj_per_image_mean": 126.50010629726918,
+      "rail_gross_mj_per_image_sample_sd": 8.201907945809362
+    }
+  ]
+}

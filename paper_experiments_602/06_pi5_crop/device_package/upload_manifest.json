@@ -1,0 +1,109 @@
+{
+  "files": [
+    {
+      "relative": "manifest.json",
+      "sha256": "3fc48ac6399b131fc689775cb705c137d70ee2d2a75613be6f8b763e552865be",
+      "bytes": 491728
+    },
+    {
+      "relative": "models/model.onnx",
+      "sha256": "9b81e9535cf5bec0be15f9cf5e625d8402603146f18809d3d4d5f7c6c968a346",
+      "bytes": 4971945
+    },
+    {
+      "relative": "reference/onnx_logits.npy",
+      "sha256": "641971522b10cf4a2fe7b266b870782465ee178da3c5aec62f0da82f99d17275",
+      "bytes": 55928
+    },
+    {
+      "relative": "scripts/common.py",
+      "sha256": "2d87f802fd8e7bb14840a7b96011559eb3e94980ec562a56406239ff5dead643",
+      "bytes": 2562
+    },
+    {
+      "relative": "scripts/cropresize.so",
+      "sha256": "9d7d8364ce87ca754f8422dc2e9004374ca4b9695b5a57442bbec282b89acdbf",
+      "bytes": 70496
+    },
+    {
+      "relative": "scripts/device_core.py",
+      "sha256": "eb89d3ad8d740d990033d1087eeec566748f1a546be71f0640a7b87bba5891a2",
+      "bytes": 11209
+    },
+    {
+      "relative": "scripts/device_sequence.py",
+      "sha256": "a8fd2b3e5300ae3ebd37e473bba71ff843b0b9a6069ef39e225a547abbd61196",
+      "bytes": 3539
+    },
+    {
+      "relative": "scripts/device_worker.py",
+      "sha256": "87212f66e75d2131b54ca880e47dc72de16d772677ce30b8a230429397f268a6",
+      "bytes": 8223
+    },
+    {
+      "relative": "scripts/direct.so",
+      "sha256": "0bd1c2633e1d3db8940a007f76a7a657be010229af828bfdfccd76732f3cc056",
+      "bytes": 78800
+    },
+    {
+      "relative": "scripts/dw8.so",
+      "sha256": "942b9c76eca6174d69e6238a8d6c614c287544af5e39a17f9005da710daa07d2",
+      "bytes": 76560
+    },
+    {
+      "relative": "scripts/dw_silu.so",
+      "sha256": "28ccbb444210c0a9287f498d5d86b6fa2f4c781552f2f8d28e0e97ea52e849a5",
+      "bytes": 76568
+    },
+    {
+      "relative": "scripts/fc.so",
+      "sha256": "a5111a3f345e87f7d15e11d7a74ed0f5396a674122331c9304b640d77da6302d",
+      "bytes": 75240
+    },
+    {
+      "relative": "scripts/lut.so",
+      "sha256": "dfad1c3a821bbc711aa1fd434fee0e34bcf84e686358b3f8ffdec3a2ab4a6a8d",
+      "bytes": 69224
+    },
+    {
+      "relative": "scripts/more_ops.so",
+      "sha256": "9d3e4a42a0b214da5a8f1751982190cc45e5c208c75207be3ec9bb5c3cfe35aa",
+      "bytes": 78056
+    },
+    {
+      "relative": "scripts/preprocess_candidates.py",
+      "sha256": "9968242aad728e24641dee68b61e2e49f625bf74216612b90ed9abf851d2d202",
+      "bytes": 1173
+    },
+    {
+      "relative": "scripts/pw24_silu.so",
+      "sha256": "b71be829820ffa313fab06b5d768902e851f1d4b3770223378fab0860611fb50",
+      "bytes": 75208
+    },
+    {
+      "relative": "scripts/pw_silu.so",
+      "sha256": "94a0e15d72769e46e9e1eee2ca339a193925b864060341fe39e101919d2f9c95",
+      "bytes": 75200
+    },
+    {
+      "relative": "scripts/runtime.py",
+      "sha256": "0956ef407d3659ee7b7d87583918f730c435230452e8d363d8cea29a01f6acd3",
+      "bytes": 1942
+    },
+    {
+      "relative": "scripts/stem_silu.so",
+      "sha256": "a668b1aed71d348c901f2ba7cae86d734fe36607778099c1069c4d7cd36692bc",
+      "bytes": 75208
+    },
+    {
+      "relative": "test_plan.json",
+      "sha256": "670e3884d7248caff070f670ba0c9c32af1e72730178e5889d505edadf5f312f",
+      "bytes": 907
+    },
+    {
+      "relative": "validation/manifest.json",
+      "sha256": "11fde6e7b5b265120b083bdd69abc642541a17d525e2bfc9add3d35d369b3508",
+      "bytes": 10788
+    }
+  ]
+}

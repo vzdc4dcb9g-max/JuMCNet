@@ -1,0 +1,13 @@
+{
+  "group": "no_local",
+  "seed": 2222,
+  "best_epoch": 151,
+  "alpha_by_stage": "[-0.34876301884651184, 0.2836431562900543, -0.2415429651737213]",
+  "val200_accuracy_pct": 94.8917748917749,
+  "val200_macro_f1_pct": 94.89059497730597,
+  "test_accuracy_pct": 93.33333333333333,
+  "test_macro_f1_pct": 93.40203808214264,
+  "correct": 2170,
+  "test_count": 2325,
+  "checkpoint_sha256": "0051a11299781d6ac6f99dbf8a04c3912feeda6838012bcd7ab0fb6fddd9d506"
+}

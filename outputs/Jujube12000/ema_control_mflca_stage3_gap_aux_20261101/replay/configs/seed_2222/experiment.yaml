@@ -1,0 +1,40 @@
+experiment_name: jujube_r2_2222_r10
+output_namespace: ema_control_mflca_stage3_gap_aux_20261101_replay
+output_root: runs
+epochs: 200
+batch_size: 32
+learning_rate: 0.0005
+weight_decay: 0.05
+optimizer: adamw
+warmup_epochs: 1
+scheduler: cosine
+label_smoothing: 0.0
+amp: true
+train_repeat_factor: 1
+monitor: macro_f1
+monitor_mode: max
+save_last: true
+topk_ema: 5
+augmentation:
+  random_resized_crop:
+    scale:
+    - 0.7
+    - 1.0
+    ratio:
+    - 0.8
+    - 1.25
+  horizontal_flip: 0.5
+  vertical_flip: 0.5
+  rotation_degrees: 15
+  shear_degrees: 10
+  color_jitter:
+    brightness: 0.2
+    contrast: 0.2
+    saturation: 0.2
+    hue: 0.0
+  random_erasing:
+    probability: 0.25
+    scale:
+    - 0.02
+    - 0.2
+    value: random

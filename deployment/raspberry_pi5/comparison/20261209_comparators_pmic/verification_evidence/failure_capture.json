@@ -1,0 +1,21 @@
+{
+  "hashes": {
+    "manifest.json": "92d0e239dc01071412631b738304fc551876f84a06925421f873bb300adbf788",
+    "device_infer.py": "6a1eee535e05fcc79077287fa721baa29e2edaf0c58c9ec34417e9dc6cdf2516",
+    "runner.py": "d34f7b675d30cb3a1f4c574b042b7da02389c39f900445f99c61e6f934bd0e4d",
+    "legacy_meter.py": "cbdfe23563c552e8179301004ada89283f6337aa8b7c97349b974634d5be2ec7",
+    "results/progress.json": "ec4ac77995754eedd10c17fcd66b14caa666dfb9ad2fb71e3a3481c6c828b9c9",
+    "results/protocol.json": "6e8326cf83f3d6f5e1e2f4949ba1ae0f37fc9eeb30c48c5949c68c87a2af41b9",
+    "results/initial_pmic_readout.txt": "bed395de19497ea12b302c7138ff774f6f81baa27abd52b349e905f14ab11a5b",
+    "console.log": "c4c0e063fd059ecd5c3cd7727addaaa5df3c004dfc3c7b0dadb40badb8c33961",
+    "run.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/runs/resnet18_seed2222/phase.json": "3924b7a5eff8e9d1973b1201e12dc85b9d5f9c94c731d86fb05c656a1175ccc4",
+    "results/runs/resnet18_seed2222/worker.log": "65d1cf52d5b854ca838d091adb464a08e840d4d141da11ac4a6eea17fe902abc",
+    "results/runs/resnet18_seed2222/rails.csv": "f5e590e54965ea18293d3f29a8e01ec7338e04cd98f87681d5757153b49d41a0",
+    "results/runs/resnet18_seed2222/power_windows.json": "34ceb3bb07031c1ca8e986867ca6185a3b4fcf2c070af5c8ce281934e7bffca9"
+  },
+  "throttled": "throttled=0x80000",
+  "temperature": "temp=52.1'C",
+  "failed_job": "resnet18_seed2222",
+  "remote_parent": "/home/admin/projects/jujube-benchmark/comparator_pmic_4334c26aa0694cd9"
+}

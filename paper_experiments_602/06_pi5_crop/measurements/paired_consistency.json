@@ -1,0 +1,48 @@
+{
+  "pairs": [
+    {
+      "left": "baseline_1",
+      "right": "resize_1",
+      "logits_bitwise_equal": true,
+      "predictions_identical": true,
+      "max_abs": 0.0
+    },
+    {
+      "left": "baseline_1",
+      "right": "resize_2",
+      "logits_bitwise_equal": true,
+      "predictions_identical": true,
+      "max_abs": 0.0
+    },
+    {
+      "left": "baseline_1",
+      "right": "baseline_2",
+      "logits_bitwise_equal": true,
+      "predictions_identical": true,
+      "max_abs": 0.0
+    },
+    {
+      "left": "resize_1",
+      "right": "resize_2",
+      "logits_bitwise_equal": true,
+      "predictions_identical": true,
+      "max_abs": 0.0
+    },
+    {
+      "left": "resize_1",
+      "right": "baseline_2",
+      "logits_bitwise_equal": true,
+      "predictions_identical": true,
+      "max_abs": 0.0
+    },
+    {
+      "left": "resize_2",
+      "right": "baseline_2",
+      "logits_bitwise_equal": true,
+      "predictions_identical": true,
+      "max_abs": 0.0
+    }
+  ],
+  "all_logits_bitwise_equal": true,
+  "all_predictions_identical": true
+}

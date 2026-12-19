@@ -1,0 +1,15 @@
+{
+  "epoch": 118,
+  "source": "ema",
+  "val_f1": 0.9451511921336481,
+  "seed": 2222,
+  "group": "mobilevitv3_fusion",
+  "alpha_by_stage": [],
+  "registered_local_keys": [],
+  "registered_v3_keys": [
+    "backbone.stages.2.1.v3_fusion.0.weight",
+    "backbone.stages.3.1.v3_fusion.0.weight",
+    "backbone.stages.4.1.v3_fusion.0.weight"
+  ],
+  "registered_gamma_keys": []
+}

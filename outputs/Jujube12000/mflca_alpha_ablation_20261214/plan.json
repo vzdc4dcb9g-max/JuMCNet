@@ -1,0 +1,102 @@
+{
+  "dataset": "Jujube12000",
+  "split_seed": 2222,
+  "split_sha256": {
+    "train": "1c1bbc46f19ddb3621facde7d0a6cec508680612daba4d96edcea5e05419956f",
+    "val": "4895a5dd8e08002964d84d06cd33559abbff1ab74cf443c76eafe2ce02cd50f4",
+    "test": "e14e7d4cf898c5cac7afecd2c5d9ab74047ac2d925d44a55ead8e7456c63a6a8"
+  },
+  "epochs": 200,
+  "modes": {
+    "fixed_05": 0.5,
+    "fixed_10": 1.0,
+    "shared": "one zero-initialized learned scalar across stages 2,3,4"
+  },
+  "seeds": [
+    1111,
+    2222,
+    3333
+  ],
+  "reference": "E:\\vsCodeWorkspace\\JujubeDefectBench\\runs\\Jujube12000\\jumcnet",
+  "config_sha256": {
+    "configs/fixed_05/seed_1111.yaml": "821a9a88090af30f8484eb073fbb368aaee46c697695c95b28f2158fa24868fc",
+    "configs/fixed_05/seed_2222.yaml": "5d42f5f216d3ca3ce86dc3af723bad588d2fe0577d31cd614e438ab0b8070416",
+    "configs/fixed_05/seed_3333.yaml": "a072972cbbab15039f2ed92e0cafa906dcfbb4a0ce34187e3b0fb99affe05b1d",
+    "configs/fixed_10/seed_1111.yaml": "8ffc12f3bd09a5f1935b05135bc96960a8c484857ca52eac737880f16fcbe855",
+    "configs/fixed_10/seed_2222.yaml": "8a0218dbc8416e23289cbc38ac07b284e490b8bb3f99e87363ce7ccb035081e9",
+    "configs/fixed_10/seed_3333.yaml": "f3b807f013d9de14766e14bceccb5dc8b6e1b9a1fe36ce0a4c376d928d10ecb3",
+    "configs/shared/seed_1111.yaml": "c1d06d4045c973b7293d3d581f4dbf7f21fbdfa3534496123b49e60e52cc99c0",
+    "configs/shared/seed_2222.yaml": "3d802772f7438e134d830c2265868640394849242bad3ec8d16cd3a3fe5c0635",
+    "configs/shared/seed_3333.yaml": "a8eb246435ece9b723b26e17835c444ae18168daac3628ef865e712b05421d3d"
+  },
+  "selection": "first highest EMA validation Macro-F1, best.pth",
+  "test": "CPU FP32",
+  "source_sha256": {
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\train.py": "61292604bc0ebb9890543e72cc30e513a7297879362e71209e7e518ddc636ef2",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\test.py": "4bd4ffccaf8a8df2d849ce30e55ffd7e1894f191b54355837e4778e549e4b2fc",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\__init__.py": "ddda0a104e592c10036531bd607990bf854e547245b8e2e96010abca8a86b707",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\config.py": "b15dc3374274cc8ce74359fa557419c19615271167fd7741bad4bd92f43b17bd",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\datasets.py": "3e21d29f8eb4a659a9e25c388ebae9c0f7778d5a1b49ba759248cb25e33e1b8f",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\engine.py": "3f8db1acd017b8e5140675bf932f4f064f00bdd0d6a92889f3272d7dd4b94643",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\losses.py": "95b24d22f80e8cd627eea3f3365b1e8b5c7132d0e5fb5ffc57252675e43cd747",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\metrics.py": "ce3878df3e33ae43c8e2f7a63c09a7749c2a518c57ce696697bab594a80be0c4",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\models\\__init__.py": "1b9a93d0044576af73b2bcda700ce3045b04e556e6ca12bec47c5ec4c32ed26c",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\models\\julitemobileatt_paperfaithful.py": "e5ee2ef2a7c3835e77a44932ea7689718207421502fcc8adc3cc4dc3b993c5ac",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\models\\jumcnet.py": "14a0b06adc70905846f7c5f2aee81221eaaa6b09724bf432b402505e30fd5d90",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\models\\mobilevit_xxs_dfn.py": "366a5fe8ee67cb5d90fed5a6f233e481bdfe22b6ddee036de961d62dcb1bf890",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\models\\mobilevit_xxs_plain_rcaux.py": "2073f7111b7c8535b1f3194cb8fa40001b1b3c4c1bf14cafc27cf7730a604673",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\models\\model_factory.py": "bc430bec5a00600210d56cb9a3a88d8a1e9c12ecc5080a8efda292ccb06855f3",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\reproducibility.py": "39fc0b0da99e996e6e032edf6b941c764a5c5a740054de8ae4353e831307769a",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\sharpness.py": "3bc9458117e7b68d98e8c9040a2c3bd59666226f5ecb417c59d2bd3d49bd47cb",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\src\\utils.py": "4fcfe3047b3a0f80b1d8fdc6929da7e3fa680465d937f59533289bc123a652a1",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\worker.py": "5500988650a0cc37c8f16d774e1623f804a49dbbad04f277c594ca028e777733",
+    "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\alpha_model.py": "275d726c358c8c54be76963f08eff3187073065bd97c065e5d1848d54b4f6526"
+  },
+  "jobs": [
+    {
+      "group": "fixed_05",
+      "seed": 1111,
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\runs\\fixed_05\\seed_1111"
+    },
+    {
+      "group": "fixed_05",
+      "seed": 2222,
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\runs\\fixed_05\\seed_2222"
+    },
+    {
+      "group": "fixed_05",
+      "seed": 3333,
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\runs\\fixed_05\\seed_3333"
+    },
+    {
+      "group": "fixed_10",
+      "seed": 1111,
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\runs\\fixed_10\\seed_1111"
+    },
+    {
+      "group": "fixed_10",
+      "seed": 2222,
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\runs\\fixed_10\\seed_2222"
+    },
+    {
+      "group": "fixed_10",
+      "seed": 3333,
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\runs\\fixed_10\\seed_3333"
+    },
+    {
+      "group": "shared",
+      "seed": 1111,
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\runs\\shared\\seed_1111"
+    },
+    {
+      "group": "shared",
+      "seed": 2222,
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\runs\\shared\\seed_2222"
+    },
+    {
+      "group": "shared",
+      "seed": 3333,
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\runs\\shared\\seed_3333"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "ema": {
+    "epoch": 112,
+    "val_macro_f1": 0.9485203811552009,
+    "sha256": "a9a729c03dbc6fdfb40d9d881d9dc9acb13eedfa76bd86fd9dca76b30db88ba5"
+  },
+  "raw": {
+    "epoch": 112,
+    "val_macro_f1": 0.9452353645448265,
+    "sha256": "805f308745061705eb578b89cd27fed872d4aa5905802e60fe2a2a32507b431b"
+  },
+  "auxiliary_schedule_verified": [
+    0.007500000000000018,
+    0.14999999999999927,
+    0.14999999999999927,
+    0.07499999999999964,
+    0.0
+  ],
+  "topk_policy": "The top-k EMA average was saved separately. Only best.pth was used for the primary evaluation."
+}

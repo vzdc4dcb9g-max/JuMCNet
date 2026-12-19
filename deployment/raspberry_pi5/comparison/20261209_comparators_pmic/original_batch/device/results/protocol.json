@@ -1,0 +1,32 @@
+{
+  "rails": [
+    "0V8_AON",
+    "0V8_SW",
+    "1V1_SYS",
+    "1V8_SYS",
+    "3V3_ADC",
+    "3V3_DAC",
+    "3V3_SYS",
+    "3V7_WL_SW",
+    "DDR_VDD2",
+    "DDR_VDDQ",
+    "HDMI",
+    "VDD_CORE"
+  ],
+  "target_hz": 4,
+  "boundary": "12 matched PMIC rails, full test-image processing wall time",
+  "integration": "Midpoint timestamp; interpolate power to exact window bounds; trapezoidal integration",
+  "n_test": 2325,
+  "idle_seconds": 30,
+  "training_seeds": [
+    1111,
+    2222,
+    3333,
+    4444,
+    5555
+  ],
+  "measurements_per_seed": 1,
+  "warmup": 100,
+  "pure_iterations": 500,
+  "validation_inputs": 48
+}

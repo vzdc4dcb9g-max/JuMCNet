@@ -1,0 +1,13 @@
+{
+  "group": "fixed_05",
+  "seed": 3333,
+  "best_epoch": 152,
+  "alpha": 0.5,
+  "val200_accuracy_pct": 94.02597402597402,
+  "val200_macro_f1_pct": 94.07497116715147,
+  "test_accuracy_pct": 94.23655913978494,
+  "test_macro_f1_pct": 94.29384795339688,
+  "correct": 2191,
+  "test_count": 2325,
+  "checkpoint_sha256": "22a0a1a0a5c50f787d1640c49f833e914b131fb7510d729eeea581657e5200cf"
+}

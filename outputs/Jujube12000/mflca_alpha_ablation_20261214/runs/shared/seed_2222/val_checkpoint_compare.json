@@ -1,0 +1,37 @@
+{
+  "split": "val",
+  "note": "best.pth is selected on this same val split, so it is expected to look equal or better here. topk_ema averages the k highest-val EMA snapshots, not the final k epochs.",
+  "topk": 5,
+  "topk_epochs": [
+    131,
+    168,
+    166,
+    170,
+    171
+  ],
+  "topk_val_scores": [
+    0.951486662025669,
+    0.9510235188806617,
+    0.9510176654612171,
+    0.9509178656830891,
+    0.9509178656830891
+  ],
+  "topk_ema": {
+    "loss": 0.16981971088748474,
+    "accuracy": 0.9506493506493506,
+    "macro_precision": 0.9526715004326944,
+    "macro_recall": 0.9493534233009914,
+    "macro_f1": 0.9506113370692947
+  },
+  "topk_path": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\runs\\shared\\seed_2222\\checkpoints\\topk_ema.pth",
+  "best_path": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\mflca_alpha_ablation_20261214\\runs\\shared\\seed_2222\\checkpoints\\best.pth",
+  "best": {
+    "loss": 0.16096215279071363,
+    "accuracy": 0.9515151515151515,
+    "macro_precision": 0.9533112993395142,
+    "macro_recall": 0.9503974537256513,
+    "macro_f1": 0.951486662025669
+  },
+  "best_epoch": 131,
+  "val_macro_f1_winner": "best"
+}

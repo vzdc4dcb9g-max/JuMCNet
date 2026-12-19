@@ -1,0 +1,41 @@
+{
+  "seed": 2222,
+  "scope": "Tables 10 and 11, final crop-aware resizing pair",
+  "order": [
+    [
+      "baseline",
+      1
+    ],
+    [
+      "resize",
+      1
+    ],
+    [
+      "resize",
+      2
+    ],
+    [
+      "baseline",
+      2
+    ]
+  ],
+  "same_optimized_graph_and_checkpoint": true,
+  "settings": {
+    "precision": "FP32",
+    "intra_threads": 4,
+    "inter_threads": 1,
+    "warmup_per_process": 100,
+    "pure_iterations_per_process": 500,
+    "validation_inputs": 48,
+    "test_images": 2325,
+    "independent_processes_per_variant": 2
+  },
+  "cooldown": {
+    "minimum_seconds": 12,
+    "maximum_seconds": 60,
+    "target_celsius": 50
+  },
+  "aggregation": "Average the two processes per configuration within seed 2222; combine with the unchanged other four seeds and compute mean and sample SD (ddof=1).",
+  "manuscript_changes_authorized": false,
+  "overwrite_prior_artifacts": false
+}

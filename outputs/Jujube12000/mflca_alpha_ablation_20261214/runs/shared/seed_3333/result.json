@@ -1,0 +1,13 @@
+{
+  "group": "shared",
+  "seed": 3333,
+  "best_epoch": 95,
+  "alpha": -0.35591769218444824,
+  "val200_accuracy_pct": 94.02597402597402,
+  "val200_macro_f1_pct": 94.10673183465445,
+  "test_accuracy_pct": 93.97849462365592,
+  "test_macro_f1_pct": 94.04373593446698,
+  "correct": 2185,
+  "test_count": 2325,
+  "checkpoint_sha256": "ef0def721fb58dcc2311fa01b25260f4443250d48ecedd93713e47d8a9f1be1e"
+}

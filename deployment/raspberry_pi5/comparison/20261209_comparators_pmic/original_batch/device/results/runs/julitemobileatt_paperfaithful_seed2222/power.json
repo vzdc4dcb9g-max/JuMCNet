@@ -1,0 +1,43 @@
+{
+  "run": "julitemobileatt_paperfaithful_seed2222",
+  "job_id": "julitemobileatt_paperfaithful_seed2222",
+  "seed": 2222,
+  "model_key": "julitemobileatt_paperfaithful",
+  "model": "Ju-LiteMobileAtt",
+  "test_images": 2325,
+  "rails": [
+    "0V8_AON",
+    "0V8_SW",
+    "1V1_SYS",
+    "1V8_SYS",
+    "3V3_ADC",
+    "3V3_DAC",
+    "3V3_SYS",
+    "3V7_WL_SW",
+    "DDR_VDD2",
+    "DDR_VDDQ",
+    "HDMI",
+    "VDD_CORE"
+  ],
+  "idle": {
+    "seconds": 30.000074797,
+    "sample_intervals": 121,
+    "max_sample_gap_s": 0.300297846,
+    "median_sample_gap_s": 0.249988992,
+    "joules": 43.84806590831395,
+    "mean_w": 1.4615985528375663
+  },
+  "full": {
+    "seconds": 68.177514815,
+    "sample_intervals": 274,
+    "max_sample_gap_s": 0.254089103,
+    "median_sample_gap_s": 0.2499575015,
+    "joules": 302.9189019386803,
+    "mean_w": 4.443090992105713
+  },
+  "rail_j_per_image": 0.13028769975857216,
+  "wall_ms_per_image": 29.323662286021506,
+  "idle_subtracted_rail_j_per_image": 0.08742827739742562,
+  "model_sha256": "e30a5c59ac056f1c5b2f3d68973f89cf81cf6b43d863306db9335398b7343d4d",
+  "checkpoint_sha256": "59e9c79625a6fcd1d8b4a594a85300c48cd6fcbf5b34edbc5c2c78cdf8018dae"
+}

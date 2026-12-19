@@ -1,0 +1,43 @@
+{
+  "run": "efficientnet_b0_seed1111",
+  "job_id": "efficientnet_b0_seed1111",
+  "seed": 1111,
+  "model_key": "efficientnet_b0",
+  "model": "EfficientNet-B0",
+  "test_images": 2325,
+  "rails": [
+    "0V8_AON",
+    "0V8_SW",
+    "1V1_SYS",
+    "1V8_SYS",
+    "3V3_ADC",
+    "3V3_DAC",
+    "3V3_SYS",
+    "3V7_WL_SW",
+    "DDR_VDD2",
+    "DDR_VDDQ",
+    "HDMI",
+    "VDD_CORE"
+  ],
+  "idle": {
+    "seconds": 30.000070415,
+    "sample_intervals": 121,
+    "max_sample_gap_s": 0.251971936,
+    "median_sample_gap_s": 0.249976335,
+    "joules": 42.53035513004874,
+    "mean_w": 1.4176751768150389
+  },
+  "full": {
+    "seconds": 113.628102572,
+    "sample_intervals": 456,
+    "max_sample_gap_s": 0.2997194,
+    "median_sample_gap_s": 0.250172472,
+    "joules": 570.6678506284271,
+    "mean_w": 5.022242189310744
+  },
+  "rail_j_per_image": 0.24544853790469984,
+  "wall_ms_per_image": 48.872302181505376,
+  "idle_subtracted_rail_j_per_image": 0.1761634882681762,
+  "model_sha256": "0924203cf4834e2c38c5d99431d21f455505c7e8aab35c8f2a3e1bf23131176b",
+  "checkpoint_sha256": "0f31c7dbc9c2e07aa640e44a847426307d31ae908b9f9a7c979fc1357c1b288e"
+}

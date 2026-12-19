@@ -1,0 +1,43 @@
+{
+  "run": "mobilenet_v2_seed4444",
+  "job_id": "mobilenet_v2_seed4444",
+  "seed": 4444,
+  "model_key": "mobilenet_v2",
+  "model": "MobileNetV2",
+  "test_images": 2325,
+  "rails": [
+    "0V8_AON",
+    "0V8_SW",
+    "1V1_SYS",
+    "1V8_SYS",
+    "3V3_ADC",
+    "3V3_DAC",
+    "3V3_SYS",
+    "3V7_WL_SW",
+    "DDR_VDD2",
+    "DDR_VDDQ",
+    "HDMI",
+    "VDD_CORE"
+  ],
+  "idle": {
+    "seconds": 30.000079264,
+    "sample_intervals": 121,
+    "max_sample_gap_s": 0.287876617,
+    "median_sample_gap_s": 0.24998791,
+    "joules": 46.585618026461916,
+    "mean_w": 1.552849831379096
+  },
+  "full": {
+    "seconds": 47.643651357,
+    "sample_intervals": 191,
+    "max_sample_gap_s": 0.302434701,
+    "median_sample_gap_s": 0.249790695,
+    "joules": 257.4049239599426,
+    "mean_w": 5.402711938074906
+  },
+  "rail_j_per_image": 0.11071179525158822,
+  "wall_ms_per_image": 20.491893056774195,
+  "idle_subtracted_rail_j_per_image": 0.07889096257373794,
+  "model_sha256": "a60e3bc00a480d416665a13676a74e258433035c95ccd4811cbc3e574aacea11",
+  "checkpoint_sha256": "9d7f76be80c0dcd659dcea2668332400a53859e756b5eafdf4f3c77fe61a2b78"
+}

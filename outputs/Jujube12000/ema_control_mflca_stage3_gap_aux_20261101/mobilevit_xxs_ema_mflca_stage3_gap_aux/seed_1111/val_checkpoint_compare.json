@@ -1,0 +1,37 @@
+{
+  "split": "val",
+  "note": "best.pth is selected on this same val split, so it is expected to look equal or better here. topk_ema averages the k highest-val EMA snapshots, not the final k epochs.",
+  "topk": 5,
+  "topk_epochs": [
+    106,
+    107,
+    99,
+    142,
+    141
+  ],
+  "topk_val_scores": [
+    0.9477850574479786,
+    0.9469454387969322,
+    0.9461967053104021,
+    0.9454593690720555,
+    0.9454423506122697
+  ],
+  "topk_ema": {
+    "loss": 0.15743714688402233,
+    "accuracy": 0.9437229437229437,
+    "macro_precision": 0.9462374029294468,
+    "macro_recall": 0.9436983660440568,
+    "macro_f1": 0.944543534877703
+  },
+  "topk_path": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\ema_control_mflca_stage3_gap_aux_20261101\\mobilevit_xxs_ema_mflca_stage3_gap_aux\\seed_1111\\checkpoints\\topk_ema.pth",
+  "best_path": "E:\\vsCodeWorkspace\\JujubeDefectBench\\outputs\\Jujube12000\\ema_control_mflca_stage3_gap_aux_20261101\\mobilevit_xxs_ema_mflca_stage3_gap_aux\\seed_1111\\checkpoints\\best.pth",
+  "best": {
+    "loss": 0.15793523189180342,
+    "accuracy": 0.9471861471861471,
+    "macro_precision": 0.949624569425911,
+    "macro_recall": 0.9468293774954436,
+    "macro_f1": 0.9477850574479786
+  },
+  "best_epoch": 106,
+  "val_macro_f1_winner": "best"
+}

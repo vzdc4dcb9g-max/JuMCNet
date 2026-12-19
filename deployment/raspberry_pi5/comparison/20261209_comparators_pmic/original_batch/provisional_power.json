@@ -1,0 +1,402 @@
+{
+  "mobilenet_v2_seed1111": {
+    "job_id": "mobilenet_v2_seed1111",
+    "model": "MobileNetV2",
+    "seed": 1111,
+    "wall_ms_per_image": 26.409615609892473,
+    "rail_j_per_image": 0.11881705186644213,
+    "mean_w": 4.499007241208608
+  },
+  "resnet18_seed1111": {
+    "job_id": "resnet18_seed1111",
+    "model": "ResNet18",
+    "seed": 1111,
+    "wall_ms_per_image": 56.22832743483871,
+    "rail_j_per_image": 0.35324348513531334,
+    "mean_w": 6.282304689654453
+  },
+  "mobilenet_v3_large_seed1111": {
+    "job_id": "mobilenet_v3_large_seed1111",
+    "model": "MobileNetV3-Large",
+    "seed": 1111,
+    "wall_ms_per_image": 25.430598637419354,
+    "rail_j_per_image": 0.11341454461290126,
+    "mean_w": 4.4597670007665355
+  },
+  "efficientnet_b0_seed1111": {
+    "job_id": "efficientnet_b0_seed1111",
+    "model": "EfficientNet-B0",
+    "seed": 1111,
+    "wall_ms_per_image": 48.872302181505376,
+    "rail_j_per_image": 0.24544853790469984,
+    "mean_w": 5.022242189310744
+  },
+  "repvit_m0_9_seed1111": {
+    "job_id": "repvit_m0_9_seed1111",
+    "model": "RepViT-M0.9",
+    "seed": 1111,
+    "wall_ms_per_image": 39.336553286021505,
+    "rail_j_per_image": 0.22440206798158177,
+    "mean_w": 5.704670318975925
+  },
+  "ghostnet_100_seed1111": {
+    "job_id": "ghostnet_100_seed1111",
+    "model": "GhostNet",
+    "seed": 1111,
+    "wall_ms_per_image": 25.926180724731182,
+    "rail_j_per_image": 0.10071379164174481,
+    "mean_w": 3.8846366424373935
+  },
+  "mobilenetv4_conv_small_seed1111": {
+    "job_id": "mobilenetv4_conv_small_seed1111",
+    "model": "MobileNetV4-Small",
+    "seed": 1111,
+    "wall_ms_per_image": 14.753039910537632,
+    "rail_j_per_image": 0.07443735753037482,
+    "mean_w": 5.045560642536225
+  },
+  "fastvit_t8_seed1111": {
+    "job_id": "fastvit_t8_seed1111",
+    "model": "FastViT-T8",
+    "seed": 1111,
+    "wall_ms_per_image": 36.028605796129035,
+    "rail_j_per_image": 0.1844186888884915,
+    "mean_w": 5.118674031741349
+  },
+  "mobilevit_xxs_ema_seed1111": {
+    "job_id": "mobilevit_xxs_ema_seed1111",
+    "model": "MobileViT-XXS",
+    "seed": 1111,
+    "wall_ms_per_image": 36.05892155182796,
+    "rail_j_per_image": 0.15610920235571749,
+    "mean_w": 4.329280955653088
+  },
+  "julitemobileatt_paperfaithful_seed1111": {
+    "job_id": "julitemobileatt_paperfaithful_seed1111",
+    "model": "Ju-LiteMobileAtt",
+    "seed": 1111,
+    "wall_ms_per_image": 29.398581540645164,
+    "rail_j_per_image": 0.13907767291884698,
+    "mean_w": 4.7307613371265695
+  },
+  "mobilenet_v3_large_seed2222": {
+    "job_id": "mobilenet_v3_large_seed2222",
+    "model": "MobileNetV3-Large",
+    "seed": 2222,
+    "wall_ms_per_image": 25.58353823483871,
+    "rail_j_per_image": 0.11193342786544352,
+    "mean_w": 4.375212952875172
+  },
+  "efficientnet_b0_seed2222": {
+    "job_id": "efficientnet_b0_seed2222",
+    "model": "EfficientNet-B0",
+    "seed": 2222,
+    "wall_ms_per_image": 49.44573183354839,
+    "rail_j_per_image": 0.2508173656886773,
+    "mean_w": 5.072578691584871
+  },
+  "repvit_m0_9_seed2222": {
+    "job_id": "repvit_m0_9_seed2222",
+    "model": "RepViT-M0.9",
+    "seed": 2222,
+    "wall_ms_per_image": 39.238805826236565,
+    "rail_j_per_image": 0.2286732853767537,
+    "mean_w": 5.827733045429584
+  },
+  "ghostnet_100_seed2222": {
+    "job_id": "ghostnet_100_seed2222",
+    "model": "GhostNet",
+    "seed": 2222,
+    "wall_ms_per_image": 26.071430895053762,
+    "rail_j_per_image": 0.1065927587641697,
+    "mean_w": 4.08848901286781
+  },
+  "mobilenetv4_conv_small_seed2222": {
+    "job_id": "mobilenetv4_conv_small_seed2222",
+    "model": "MobileNetV4-Small",
+    "seed": 2222,
+    "wall_ms_per_image": 14.787626086881719,
+    "rail_j_per_image": 0.07513368931858497,
+    "mean_w": 5.080848601198874
+  },
+  "fastvit_t8_seed2222": {
+    "job_id": "fastvit_t8_seed2222",
+    "model": "FastViT-T8",
+    "seed": 2222,
+    "wall_ms_per_image": 35.87937198752688,
+    "rail_j_per_image": 0.1809710872083229,
+    "mean_w": 5.0438755525385375
+  },
+  "mobilevit_xxs_ema_seed2222": {
+    "job_id": "mobilevit_xxs_ema_seed2222",
+    "model": "MobileViT-XXS",
+    "seed": 2222,
+    "wall_ms_per_image": 35.67494992473118,
+    "rail_j_per_image": 0.16597552861055084,
+    "mean_w": 4.652439007223119
+  },
+  "julitemobileatt_paperfaithful_seed2222": {
+    "job_id": "julitemobileatt_paperfaithful_seed2222",
+    "model": "Ju-LiteMobileAtt",
+    "seed": 2222,
+    "wall_ms_per_image": 29.323662286021506,
+    "rail_j_per_image": 0.13028769975857216,
+    "mean_w": 4.443090992105713
+  },
+  "mobilenet_v2_seed2222": {
+    "job_id": "mobilenet_v2_seed2222",
+    "model": "MobileNetV2",
+    "seed": 2222,
+    "wall_ms_per_image": 26.213772864516127,
+    "rail_j_per_image": 0.1267798583118567,
+    "mean_w": 4.836383490736289
+  },
+  "resnet18_seed2222": {
+    "job_id": "resnet18_seed2222",
+    "model": "ResNet18",
+    "seed": 2222,
+    "wall_ms_per_image": 50.56013614021505,
+    "rail_j_per_image": 0.3512165380060285,
+    "mean_w": 6.946510923784364
+  },
+  "repvit_m0_9_seed3333": {
+    "job_id": "repvit_m0_9_seed3333",
+    "model": "RepViT-M0.9",
+    "seed": 3333,
+    "wall_ms_per_image": 35.53335157634409,
+    "rail_j_per_image": 0.22745062130315633,
+    "mean_w": 6.401046093681153
+  },
+  "ghostnet_100_seed3333": {
+    "job_id": "ghostnet_100_seed3333",
+    "model": "GhostNet",
+    "seed": 3333,
+    "wall_ms_per_image": 20.887139141505376,
+    "rail_j_per_image": 0.09922488683883555,
+    "mean_w": 4.75052548683717
+  },
+  "mobilenetv4_conv_small_seed3333": {
+    "job_id": "mobilenetv4_conv_small_seed3333",
+    "model": "MobileNetV4-Small",
+    "seed": 3333,
+    "wall_ms_per_image": 13.412078611612902,
+    "rail_j_per_image": 0.06679855344967037,
+    "mean_w": 4.9804773282369945
+  },
+  "fastvit_t8_seed3333": {
+    "job_id": "fastvit_t8_seed3333",
+    "model": "FastViT-T8",
+    "seed": 3333,
+    "wall_ms_per_image": 32.13600821978495,
+    "rail_j_per_image": 0.2023219995610633,
+    "mean_w": 6.295803703351718
+  },
+  "mobilevit_xxs_ema_seed3333": {
+    "job_id": "mobilevit_xxs_ema_seed3333",
+    "model": "MobileViT-XXS",
+    "seed": 3333,
+    "wall_ms_per_image": 28.256879165591396,
+    "rail_j_per_image": 0.14898107500817004,
+    "mean_w": 5.272382492599726
+  },
+  "julitemobileatt_paperfaithful_seed3333": {
+    "job_id": "julitemobileatt_paperfaithful_seed3333",
+    "model": "Ju-LiteMobileAtt",
+    "seed": 3333,
+    "wall_ms_per_image": 22.37085147139785,
+    "rail_j_per_image": 0.11887986770091916,
+    "mean_w": 5.314051986483951
+  },
+  "mobilenet_v2_seed3333": {
+    "job_id": "mobilenet_v2_seed3333",
+    "model": "MobileNetV2",
+    "seed": 3333,
+    "wall_ms_per_image": 20.34237736516129,
+    "rail_j_per_image": 0.11688251535964954,
+    "mean_w": 5.745764777711015
+  },
+  "resnet18_seed3333": {
+    "job_id": "resnet18_seed3333",
+    "model": "ResNet18",
+    "seed": 3333,
+    "wall_ms_per_image": 50.939823673978495,
+    "rail_j_per_image": 0.36260919526599966,
+    "mean_w": 7.118383400514807
+  },
+  "mobilenet_v3_large_seed3333": {
+    "job_id": "mobilenet_v3_large_seed3333",
+    "model": "MobileNetV3-Large",
+    "seed": 3333,
+    "wall_ms_per_image": 21.127217408172044,
+    "rail_j_per_image": 0.10290863142126322,
+    "mean_w": 4.87090322559269
+  },
+  "efficientnet_b0_seed3333": {
+    "job_id": "efficientnet_b0_seed3333",
+    "model": "EfficientNet-B0",
+    "seed": 3333,
+    "wall_ms_per_image": 37.44202995612903,
+    "rail_j_per_image": 0.2211704239792157,
+    "mean_w": 5.907009428665111
+  },
+  "mobilenetv4_conv_small_seed4444": {
+    "job_id": "mobilenetv4_conv_small_seed4444",
+    "model": "MobileNetV4-Small",
+    "seed": 4444,
+    "wall_ms_per_image": 13.645085075698924,
+    "rail_j_per_image": 0.06738434563363635,
+    "mean_w": 4.938360241787265
+  },
+  "fastvit_t8_seed4444": {
+    "job_id": "fastvit_t8_seed4444",
+    "model": "FastViT-T8",
+    "seed": 4444,
+    "wall_ms_per_image": 32.35797516473119,
+    "rail_j_per_image": 0.19491148466234642,
+    "mean_w": 6.023599550653949
+  },
+  "mobilevit_xxs_ema_seed4444": {
+    "job_id": "mobilevit_xxs_ema_seed4444",
+    "model": "MobileViT-XXS",
+    "seed": 4444,
+    "wall_ms_per_image": 28.22183770193548,
+    "rail_j_per_image": 0.14713471978857867,
+    "mean_w": 5.213505985773848
+  },
+  "julitemobileatt_paperfaithful_seed4444": {
+    "job_id": "julitemobileatt_paperfaithful_seed4444",
+    "model": "Ju-LiteMobileAtt",
+    "seed": 4444,
+    "wall_ms_per_image": 22.466920883010754,
+    "rail_j_per_image": 0.12178176458481613,
+    "mean_w": 5.4204919854819185
+  },
+  "mobilenet_v2_seed4444": {
+    "job_id": "mobilenet_v2_seed4444",
+    "model": "MobileNetV2",
+    "seed": 4444,
+    "wall_ms_per_image": 20.491893056774195,
+    "rail_j_per_image": 0.11071179525158822,
+    "mean_w": 5.402711938074906
+  },
+  "resnet18_seed4444": {
+    "job_id": "resnet18_seed4444",
+    "model": "ResNet18",
+    "seed": 4444,
+    "wall_ms_per_image": 51.31098814838709,
+    "rail_j_per_image": 0.3607791077147502,
+    "mean_w": 7.031225098830823
+  },
+  "mobilenet_v3_large_seed4444": {
+    "job_id": "mobilenet_v3_large_seed4444",
+    "model": "MobileNetV3-Large",
+    "seed": 4444,
+    "wall_ms_per_image": 20.8422688572043,
+    "rail_j_per_image": 0.11492809024611218,
+    "mean_w": 5.514183270233862
+  },
+  "efficientnet_b0_seed4444": {
+    "job_id": "efficientnet_b0_seed4444",
+    "model": "EfficientNet-B0",
+    "seed": 4444,
+    "wall_ms_per_image": 37.570809280430105,
+    "rail_j_per_image": 0.21914790109021978,
+    "mean_w": 5.832930013684044
+  },
+  "repvit_m0_9_seed4444": {
+    "job_id": "repvit_m0_9_seed4444",
+    "model": "RepViT-M0.9",
+    "seed": 4444,
+    "wall_ms_per_image": 35.285791388387096,
+    "rail_j_per_image": 0.21993772470229248,
+    "mean_w": 6.233039306996418
+  },
+  "ghostnet_100_seed4444": {
+    "job_id": "ghostnet_100_seed4444",
+    "model": "GhostNet",
+    "seed": 4444,
+    "wall_ms_per_image": 20.870202117849463,
+    "rail_j_per_image": 0.10096398860981291,
+    "mean_w": 4.837710149604272
+  },
+  "mobilevit_xxs_ema_seed5555": {
+    "job_id": "mobilevit_xxs_ema_seed5555",
+    "model": "MobileViT-XXS",
+    "seed": 5555,
+    "wall_ms_per_image": 28.19720827354839,
+    "rail_j_per_image": 0.14629368036316406,
+    "mean_w": 5.188232783328453
+  },
+  "julitemobileatt_paperfaithful_seed5555": {
+    "job_id": "julitemobileatt_paperfaithful_seed5555",
+    "model": "Ju-LiteMobileAtt",
+    "seed": 5555,
+    "wall_ms_per_image": 22.33078893376344,
+    "rail_j_per_image": 0.12247352652319138,
+    "mean_w": 5.484514088887173
+  },
+  "mobilenet_v2_seed5555": {
+    "job_id": "mobilenet_v2_seed5555",
+    "model": "MobileNetV2",
+    "seed": 5555,
+    "wall_ms_per_image": 20.24690164989247,
+    "rail_j_per_image": 0.10954600226774969,
+    "mean_w": 5.410506958645272
+  },
+  "resnet18_seed5555": {
+    "job_id": "resnet18_seed5555",
+    "model": "ResNet18",
+    "seed": 5555,
+    "wall_ms_per_image": 50.814233175913984,
+    "rail_j_per_image": 0.35274493705583176,
+    "mean_w": 6.941853000805164
+  },
+  "mobilenet_v3_large_seed5555": {
+    "job_id": "mobilenet_v3_large_seed5555",
+    "model": "MobileNetV3-Large",
+    "seed": 5555,
+    "wall_ms_per_image": 21.013758767311828,
+    "rail_j_per_image": 0.11482755109840098,
+    "mean_w": 5.464398462450334
+  },
+  "efficientnet_b0_seed5555": {
+    "job_id": "efficientnet_b0_seed5555",
+    "model": "EfficientNet-B0",
+    "seed": 5555,
+    "wall_ms_per_image": 37.65984758236559,
+    "rail_j_per_image": 0.21844895974189274,
+    "mean_w": 5.8005800279495165
+  },
+  "repvit_m0_9_seed5555": {
+    "job_id": "repvit_m0_9_seed5555",
+    "model": "RepViT-M0.9",
+    "seed": 5555,
+    "wall_ms_per_image": 35.50736077548387,
+    "rail_j_per_image": 0.22087273999484644,
+    "mean_w": 6.220477533980742
+  },
+  "ghostnet_100_seed5555": {
+    "job_id": "ghostnet_100_seed5555",
+    "model": "GhostNet",
+    "seed": 5555,
+    "wall_ms_per_image": 21.137058795698927,
+    "rail_j_per_image": 0.09745480302597055,
+    "mean_w": 4.610613234694751
+  },
+  "mobilenetv4_conv_small_seed5555": {
+    "job_id": "mobilenetv4_conv_small_seed5555",
+    "model": "MobileNetV4-Small",
+    "seed": 5555,
+    "wall_ms_per_image": 13.529747709247312,
+    "rail_j_per_image": 0.0687210635146848,
+    "mean_w": 5.079256834014379
+  },
+  "fastvit_t8_seed5555": {
+    "job_id": "fastvit_t8_seed5555",
+    "model": "FastViT-T8",
+    "seed": 5555,
+    "wall_ms_per_image": 32.225481759569895,
+    "rail_j_per_image": 0.20019801163951828,
+    "mean_w": 6.2124133048861605
+  }
+}

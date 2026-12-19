@@ -1,0 +1,43 @@
+{
+  "run": "resnet18_seed5555",
+  "job_id": "resnet18_seed5555",
+  "seed": 5555,
+  "model_key": "resnet18",
+  "model": "ResNet18",
+  "test_images": 2325,
+  "rails": [
+    "0V8_AON",
+    "0V8_SW",
+    "1V1_SYS",
+    "1V8_SYS",
+    "3V3_ADC",
+    "3V3_DAC",
+    "3V3_SYS",
+    "3V7_WL_SW",
+    "DDR_VDD2",
+    "DDR_VDDQ",
+    "HDMI",
+    "VDD_CORE"
+  ],
+  "idle": {
+    "seconds": 30.000079209,
+    "sample_intervals": 121,
+    "max_sample_gap_s": 0.252146917,
+    "median_sample_gap_s": 0.249987938,
+    "joules": 47.85088760908567,
+    "mean_w": 1.5950253756240231
+  },
+  "full": {
+    "seconds": 118.143092134,
+    "sample_intervals": 474,
+    "max_sample_gap_s": 0.254531055,
+    "median_sample_gap_s": 0.24999935,
+    "joules": 820.1319786548089,
+    "mean_w": 6.941853000805164
+  },
+  "rail_j_per_image": 0.35274493705583176,
+  "wall_ms_per_image": 50.814233175913984,
+  "idle_subtracted_rail_j_per_image": 0.2716949456973729,
+  "model_sha256": "14db27a64c41471cebf6a93899dddf85389de3112a7f9d7cbf7811732e298937",
+  "checkpoint_sha256": "e89e06b0e5bd2715e449f4d7527776cda1b2658eba2482957b2ade05095ffc4d"
+}

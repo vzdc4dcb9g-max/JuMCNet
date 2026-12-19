@@ -1,0 +1,51 @@
+{
+  "boundary": "sum of 12 matched Pi 5 PMIC rails; excludes bypassed 5V loads",
+  "sensor": "vcgencmd pmic_read_adc",
+  "target_hz": 4,
+  "timestamp_clock": "perf_counter_ns",
+  "sample_time": "midpoint of command",
+  "rails": [
+    "0V8_AON",
+    "0V8_SW",
+    "1V1_SYS",
+    "1V8_SYS",
+    "3V3_ADC",
+    "3V3_DAC",
+    "3V3_SYS",
+    "3V7_WL_SW",
+    "DDR_VDD2",
+    "DDR_VDDQ",
+    "HDMI",
+    "VDD_CORE"
+  ],
+  "integration": "linear interpolation at exact window bounds, trapezoid",
+  "sequence": [
+    [
+      "plain",
+      1
+    ],
+    [
+      "optimized",
+      1
+    ],
+    [
+      "optimized",
+      2
+    ],
+    [
+      "plain",
+      2
+    ],
+    [
+      "plain",
+      3
+    ],
+    [
+      "optimized",
+      3
+    ]
+  ],
+  "idle_seconds": 30,
+  "seed": 1111,
+  "source_worker_sha256": "0bc918e1498ac511208be09b6098f747ff82a276a06ef200c2b494ddb7dfe86d"
+}

@@ -1,0 +1,8 @@
+{
+  "remote_parent": "/home/admin/projects/jujube-benchmark/jujube_pmic_20261209_d0374bc586",
+  "remote_output": "/home/admin/projects/jujube-benchmark/jujube_pmic_20261209_d0374bc586/results",
+  "executable": "/home/admin/.venvs/model-infer/bin/python",
+  "source_sha256": "cbdfe23563c552e8179301004ada89283f6337aa8b7c97349b974634d5be2ec7",
+  "seed": 1111,
+  "pid": 230236
+}

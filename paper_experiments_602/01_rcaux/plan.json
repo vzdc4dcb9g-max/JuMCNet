@@ -1,0 +1,162 @@
+{
+  "dataset": "Jujube12000",
+  "split_seed": 2222,
+  "split_sha256": {
+    "train.txt": "1c1bbc46f19ddb3621facde7d0a6cec508680612daba4d96edcea5e05419956f",
+    "val.txt": "4895a5dd8e08002964d84d06cd33559abbff1ab74cf443c76eafe2ce02cd50f4"
+  },
+  "original": "E:\\vsCodeWorkspace\\JujubeDefectBench\\runs\\Jujube12000\\jumcnet",
+  "reference": {
+    "K": 4,
+    "lambda_max": 0.15
+  },
+  "groups": {
+    "k2_w015": {
+      "K": 2,
+      "lambda_max": 0.15
+    },
+    "k8_w015": {
+      "K": 8,
+      "lambda_max": 0.15
+    },
+    "k4_w010": {
+      "K": 4,
+      "lambda_max": 0.1
+    },
+    "k4_w020": {
+      "K": 4,
+      "lambda_max": 0.2
+    }
+  },
+  "seeds": [
+    1111,
+    2222,
+    3333,
+    4444,
+    5555
+  ],
+  "epochs": 200,
+  "endpoint": "epoch 200 EMA validation Accuracy and Macro-F1",
+  "jobs": [
+    {
+      "group": "k2_w015",
+      "seed": 1111,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k2_w015\\seed_1111.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k2_w015\\seed_1111"
+    },
+    {
+      "group": "k2_w015",
+      "seed": 2222,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k2_w015\\seed_2222.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k2_w015\\seed_2222"
+    },
+    {
+      "group": "k2_w015",
+      "seed": 3333,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k2_w015\\seed_3333.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k2_w015\\seed_3333"
+    },
+    {
+      "group": "k2_w015",
+      "seed": 4444,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k2_w015\\seed_4444.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k2_w015\\seed_4444"
+    },
+    {
+      "group": "k2_w015",
+      "seed": 5555,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k2_w015\\seed_5555.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k2_w015\\seed_5555"
+    },
+    {
+      "group": "k8_w015",
+      "seed": 1111,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k8_w015\\seed_1111.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k8_w015\\seed_1111"
+    },
+    {
+      "group": "k8_w015",
+      "seed": 2222,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k8_w015\\seed_2222.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k8_w015\\seed_2222"
+    },
+    {
+      "group": "k8_w015",
+      "seed": 3333,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k8_w015\\seed_3333.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k8_w015\\seed_3333"
+    },
+    {
+      "group": "k8_w015",
+      "seed": 4444,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k8_w015\\seed_4444.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k8_w015\\seed_4444"
+    },
+    {
+      "group": "k8_w015",
+      "seed": 5555,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k8_w015\\seed_5555.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k8_w015\\seed_5555"
+    },
+    {
+      "group": "k4_w010",
+      "seed": 1111,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k4_w010\\seed_1111.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k4_w010\\seed_1111"
+    },
+    {
+      "group": "k4_w010",
+      "seed": 2222,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k4_w010\\seed_2222.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k4_w010\\seed_2222"
+    },
+    {
+      "group": "k4_w010",
+      "seed": 3333,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k4_w010\\seed_3333.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k4_w010\\seed_3333"
+    },
+    {
+      "group": "k4_w010",
+      "seed": 4444,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k4_w010\\seed_4444.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k4_w010\\seed_4444"
+    },
+    {
+      "group": "k4_w010",
+      "seed": 5555,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k4_w010\\seed_5555.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k4_w010\\seed_5555"
+    },
+    {
+      "group": "k4_w020",
+      "seed": 1111,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k4_w020\\seed_1111.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k4_w020\\seed_1111"
+    },
+    {
+      "group": "k4_w020",
+      "seed": 2222,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k4_w020\\seed_2222.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k4_w020\\seed_2222"
+    },
+    {
+      "group": "k4_w020",
+      "seed": 3333,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k4_w020\\seed_3333.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k4_w020\\seed_3333"
+    },
+    {
+      "group": "k4_w020",
+      "seed": 4444,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k4_w020\\seed_4444.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k4_w020\\seed_4444"
+    },
+    {
+      "group": "k4_w020",
+      "seed": 5555,
+      "config": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\configs\\k4_w020\\seed_5555.yaml",
+      "output": "E:\\vsCodeWorkspace\\JujubeDefectBench\\paper_experiments_602\\01_rcaux\\runs\\k4_w020\\seed_5555"
+    }
+  ]
+}
